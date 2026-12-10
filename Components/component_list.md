@@ -12,4 +12,4 @@ Breadboard - Enables circuit assembly without soldering
 Connecting Wires - Provide electrical connections 
 DC Power Supply - Supplies power to the circuit 
 
-Note: Exact component values and part numbers can be added after checking the original circuit.
+

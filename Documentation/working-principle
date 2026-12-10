@@ -1,0 +1,16 @@
+# Working Principle
+
+## 1. PWM Generation Using 555 Timer
+The 555 timer IC operates in astable mode to generate a periodic pulse signal. The potentiometer adjusts the duty cycle of the PWM waveform.
+
+## 2. Motor Speed Control
+The PWM signal controls the average power delivered to the DC motor. Changing the duty cycle changes the motor speed.
+
+## 3. Direction Control Using H-Bridge
+An H-Bridge circuit controls the polarity of the voltage applied to the motor. By changing the conducting switching paths, the motor rotates in forward or reverse direction.
+
+## 4. Protection
+Protection diodes provide a path for inductive current and help protect circuit components from voltage spikes.
+
+## 5. Hardware Implementation
+The circuit was assembled on a breadboard and tested with a DC motor. The project demonstrates practical PWM generation and bidirectional motor control.
